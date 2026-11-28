@@ -27,3 +27,6 @@ Keep framework-neutral design tokens and documentation in DevelopmentSuite. WPF 
 
 ## Acceptance
 Review real screenshots in both themes, 100/125/150/200% DPI, narrow windows, ES/EN, keyboard focus, contrast, modal cancellation, icon legibility and existing functionality. Verify installer and executable branding. No production releases without approval. Visual specification remains draft until owner approves representative screens.
+
+## Release integration boundary
+DevelopmentSuite owns the end-user updater and visual experience. ReleaseInfrastructure is an independent project responsible for future release preparation, scanning, signing and publication. Both workstreams may progress independently. Preserve current signed manifest, installer identity, channel and trust-root contracts until an explicitly approved compatibility migration. The 0.3.0 public NuGet dependency has passed consumer CI in SpriteLab build #106 and MarkdownLab build #57. Real public-channel Windows updates remain a release acceptance gate. ReleaseLab and NetworkingLab are not suite members.

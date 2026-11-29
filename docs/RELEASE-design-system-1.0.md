@@ -8,4 +8,4 @@ DevelopmentSuite Design System 1.0 consolida la barra integrada, los controles y
 
 DevelopmentSuite Design System 1.0 consolidates the integrated title bar, shared controls and preferences, official brand assets and product themes. D6.2 passed all 15 visual acceptance checks. The owner-approved applications are SpriteLab 0.7.0 and MarkdownLab 1.8.0. FargaStudios.Suite.Updater remains at 0.3.0.
 
-T08 · 6/6. [Aceptación y publicación / Acceptance and publication](docs/D7-PUBLICACION.md).
+T08 · 6/6. [Aceptación y publicación / Acceptance and publication](D7-PUBLICACION.md).

@@ -8,14 +8,14 @@ Shared infrastructure for independent desktop tools by Farga Studios.
 
 | Component | Purpose | Status |
 | --- | --- | --- |
-| Suite.Updater | Signed update metadata, verified downloads, installer handoff and recovery | 0.3.0 release candidate |
+| Suite.Updater | Signed update metadata, verified downloads, installer handoff and recovery | 0.3.0 · published on NuGet.org |
 | Suite.Core | Cross-tool contracts | Planned |
-| Suite.UI | Shared design principles | Design contract |
+| Suite.UI | Shared design principles | Design System 1.0 |
 | Suite.Localization | Language resources | Design contract |
 | Suite.Settings | Local preferences | Design contract |
 | Suite.Diagnostics | Logging and diagnostics | Planned |
 
-SpriteLab and MarkdownLab have passed local Windows acceptance using 0.3.0-rc.2. The stable 0.3.0 package is being prepared for NuGet.org; production channel validation and stable consumer migration remain pending. See [acceptance results](docs/UPDATE-ACCEPTANCE-0.3.0.md). The [DevelopmentSuite Design System](docs/DESIGN-SYSTEM.md) defines the proposed shared visual contract for suite applications only.
+SpriteLab 0.7.0 and MarkdownLab 1.8.0 use Suite.Updater 0.3.0 from NuGet.org. The owner accepted both applications on Windows and approved [Design System 1.0](docs/DESIGN-SYSTEM.md). Public stable-channel validation follows release publication. [Acceptance record and publication procedure](docs/D7-PUBLICACION.md).
 
 ## Development
 
@@ -32,3 +32,9 @@ See [Architecture](docs/ARCHITECTURE.md), [Distribution](docs/DISTRIBUTION.md) a
 ## License
 
 Original project code: [MIT](LICENSE). Third-party components retain their licenses. Repository publication remains subject to review; no trademark rights are granted.
+
+## Design System 1.0
+
+Visual acceptance passed 15/15 and final acceptance passed 6/6. Windows installation, cancellation and rollback passed for both applications. [Release notes in English and Spanish](docs/RELEASE-design-system-1.0.md).
+
+El propietario aprobó ambas versiones tras comprobar conservación de documentos, proyectos y preferencias. [Resultados D7 y procedimiento de publicación](docs/D7-PUBLICACION.md).

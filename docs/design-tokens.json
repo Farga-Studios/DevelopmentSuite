@@ -1,0 +1,83 @@
+{
+  "version": "1.0",
+  "dark": {
+    "Window": "#171B22",
+    "Panel": "#202630",
+    "Viewer": "#11151C",
+    "Border": "#353E4C",
+    "Text": "#E9EDF3",
+    "Muted": "#AAB5C5",
+    "Success": "#79C9A0",
+    "Warning": "#E5B760",
+    "Error": "#F08B8B"
+  },
+  "light": {
+    "Window": "#F4F6F8",
+    "Panel": "#FFFFFF",
+    "Viewer": "#E9EDF2",
+    "Border": "#CED5DE",
+    "Text": "#202630",
+    "Muted": "#536174",
+    "Success": "#17633D",
+    "Warning": "#765000",
+    "Error": "#9B2630"
+  },
+  "products": {
+    "SpriteLab": {
+      "primary": "#086769",
+      "hover": "#087477",
+      "pressed": "#044F51",
+      "focusDark": "#77D9D3",
+      "focusLight": "#086769"
+    },
+    "MarkdownLab": {
+      "primary": "#365D91",
+      "hover": "#416AA1",
+      "pressed": "#294C7B",
+      "focusDark": "#A0C9FF",
+      "focusLight": "#365D91"
+    }
+  },
+  "font": "Segoe UI",
+  "typeSize": {
+    "body": 14,
+    "section": 16,
+    "title": 24
+  },
+  "spacing": [
+    4,
+    8,
+    12,
+    16,
+    24,
+    32
+  ],
+  "controlRadius": 4,
+  "controlHeight": 32,
+  "iconSize": 18,
+  "shell": {
+    "captionHeight": 36,
+    "captionButtonWidth": 46,
+    "captionIconSize": 18,
+    "menuPadding": [
+      10,
+      6
+    ],
+    "separatorWidth": 1
+  },
+  "preferences": {
+    "margin": 20,
+    "sectionPadding": 12,
+    "footerAlignment": "right",
+    "actions": [
+      "cancel",
+      "save"
+    ],
+    "apply": "live"
+  },
+  "studioBrand": {
+    "sourceRevision": "4168b014e714f597ed0f78f8767f314a024f155c",
+    "light": "brand/logotipo-negro.svg",
+    "dark": "brand/logotipo-blanco.svg"
+  }
+}

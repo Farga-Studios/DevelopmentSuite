@@ -72,3 +72,32 @@ A continuación, en una VM Windows respaldada con la versión base instalada, ab
 **Compatibilidad histórica.** MarkdownLab 1.6.1 consulta la API bajo Sealsworn, exige el alias antiguo y comprueba literalmente que browser_download_url empiece por `https://github.com/Sealsworn/MarkdownLab/releases/download/`. Una URL canónica de Farga-Studios falla esa comprobación incluso si la consulta de la API se redirige. Indicar instalación manual desde la release oficial a los usuarios de 1.6.1. La aceptación de 1.7.3 sí ejercitó el contrato RSA 0.3.0. Para la transición posterior, observar por separado las descargas públicas y la experiencia real de clientes instalados.
 
 Si cambia un hash, suspender la autorización para el archivo afectado. Un nuevo instalador requiere nuevo manifiesto y firma, nueva verificación del índice y repetir actualización, cancelación, restauración, persistencia de datos y T08. Un ZIP diferente requiere índice firmado actualizado, comparación de contenido y repetición de aceptación portátil. Cambios funcionales o visuales requieren además los casos correspondientes T01–T05 y D6.2.
+
+## Cierre de publicación · 29 de noviembre de 2026
+
+Se fusionaron [DevelopmentSuite #2](https://github.com/Farga-Studios/DevelopmentSuite/pull/2), [SpriteLab #3](https://github.com/Farga-Studios/SpriteLab/pull/3) y [MarkdownLab #2](https://github.com/Farga-Studios/MarkdownLab/pull/2) con CI correcto. El merge de Design System 1.0 fue 0992764507df72c9d4d9ac9821b44c38271cf7b9. El paquete NuGet sigue en 0.3.0.
+
+| Release | Commit del tag | Activación y commit de main | CI del canal |
+| --- | --- | --- | --- |
+| [SpriteLab v0.7.0](https://github.com/Farga-Studios/SpriteLab/releases/tag/v0.7.0) | 8bc67c75168b8a31a119f572e0ed259a3a1e865c | [PR #4](https://github.com/Farga-Studios/SpriteLab/pull/4) · cc1e23ca2eca0f4d9a93ce23a7d139e058c66ae9 | [Correcto](https://github.com/Farga-Studios/SpriteLab/actions/runs/46275564596) |
+| [MarkdownLab v1.8.0](https://github.com/Farga-Studios/MarkdownLab/releases/tag/v1.8.0) | 253f23ec310701b93e22b792fc4e0b0c941537dc | [PR #3](https://github.com/Farga-Studios/MarkdownLab/pull/3) · 8d600498fe77fcce452e54473b4e8c0af5f58595 | [Correcto](https://github.com/Farga-Studios/MarkdownLab/actions/runs/46275560942) |
+
+Las nueve descargas públicas anónimas coincidieron en tamaño y SHA-256 con la entrega aceptada. Esto incluye el alias histórico, los dos índices y sus firmas. Los hashes de distribución son los de la tabla anterior. Cada release contiene los enlaces de descarga de sus activos.
+
+Ambos canales se activaron por primera vez. Los commits de los tags preservan el estado anterior sin manifiesto. Los pares publicados en main coincidieron byte a byte con los cuatro archivos originales de metadata. LocalUpdateLab verificó firma, hash, retención y diario con las descargas públicas. En otra comprobación, el paquete NuGet 0.3.0 consultó directamente los canales por HTTPS, ofreció ambas actualizaciones desde las versiones base y autenticó los instaladores descargados (35 012 787 y 50 103 587 bytes respectivamente). Desde las versiones de destino devolvió que estaban al día.
+
+### Última prueba manual en clientes instalados
+
+En una VM Windows respaldada con SpriteLab 0.6.11 o MarkdownLab 1.7.3 instalados, ejecutar en PowerShell el bloque del producto correspondiente. La primera línea muestra la versión para el registro de la prueba.
+
+```powershell
+(Get-Item "$env:LOCALAPPDATA/Programs/SpriteLab/SpriteLab.App.exe").VersionInfo.FileVersion
+Start-Process "$env:LOCALAPPDATA/Programs/SpriteLab/SpriteLab.App.exe"
+```
+
+```powershell
+(Get-Item "$env:LOCALAPPDATA/Programs/MarkdownLab/MarkdownLab.exe").VersionInfo.FileVersion
+Start-Process "$env:LOCALAPPDATA/Programs/MarkdownLab/MarkdownLab.exe"
+```
+
+Abrir Ayuda → Actualizaciones / Buscar actualizaciones. Comprobar versión ofrecida y notas, descargar, instalar, esperar al cierre de Inno y volver a abrir desde Inicio. Probar proyectos o documentos y preferencias, confirmar funcionamiento y consultar de nuevo. Registrar el nuevo ID Completed y la respuesta de versión al día. En el equipo ya actualizado estos comandos solo permiten comprobar la parte de versión al día. La instalación desde el canal público en los clientes reales sigue pendiente.

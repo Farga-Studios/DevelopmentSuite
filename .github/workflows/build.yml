@@ -32,7 +32,9 @@ jobs:
             }
           } finally { $zip.Dispose() }
       - uses: actions/upload-artifact@v4
+        if: github.event_name == 'workflow_dispatch'
         with:
           name: suite-updater-candidate
           path: packages/*.nupkg
           if-no-files-found: error
+          retention-days: 1
